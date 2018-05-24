@@ -10,5 +10,5 @@ To guarantees that an activity message sent by a client reaches all clients that
 * The time mill recording time of the initial broadcast message will be added to **broadcastAct**, passed to other server.
 * The time mill property will be removed from **broadcastAct** after broadcast to server as well as before broadcast to client.
 
-**clientBroadcast**: only connections whose connTime no more than time (indicates time receiving initial broadcast message) will receive broadcast message.
+**clientBroadcast**: only connections whose connTime no more than time mill (indicates time receiving initial broadcast message) will receive broadcast message.
 
